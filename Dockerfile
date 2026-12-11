@@ -6,7 +6,7 @@ ARG ALPINE_VERSION="3.24"
 # renovate: datasource=docker depName=tonistiigi/xx versioning=docker
 ARG XX_VERSION="1.10.0"
 # renovate: datasource=github-releases depName=golangci/golangci-lint
-ARG GOLANGCI_LINT_VERSION="v2.15.0"
+ARG GOLANGCI_LINT_VERSION="v2.16.0"
 
 FROM --platform=$BUILDPLATFORM tonistiigi/xx:${XX_VERSION} AS xx
 FROM --platform=$BUILDPLATFORM golangci/golangci-lint:${GOLANGCI_LINT_VERSION}-alpine AS golangci-lint
