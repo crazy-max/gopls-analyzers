@@ -11,7 +11,7 @@ import (
 	"go/token"
 	"strings"
 
-	"github.com/crazy-max/gopls-analyzers/internal/xtools/moreiters"
+	"github.com/crazy-max/gopls-analyzers/internal/xtools/cursorutil"
 	"golang.org/x/tools/go/ast/inspector"
 )
 
@@ -39,11 +39,8 @@ func NodeContainsPos(n ast.Node, pos token.Pos) bool {
 }
 
 // EnclosingFile returns the syntax tree for the file enclosing c.
-//
-// TODO(adonovan): promote this to a method of Cursor.
 func EnclosingFile(c inspector.Cursor) *ast.File {
-	c, _ = moreiters.First(c.Enclosing((*ast.File)(nil)))
-	return c.Node().(*ast.File)
+	return cursorutil.EnclosingFile(c).Node().(*ast.File)
 }
 
 // DocComment returns the doc comment for a node, if any.

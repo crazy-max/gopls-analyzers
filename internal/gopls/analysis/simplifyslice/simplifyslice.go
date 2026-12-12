@@ -13,6 +13,7 @@ import (
 	"go/token"
 
 	"github.com/crazy-max/gopls-analyzers/internal/xtools/analysis/analyzerutil"
+	"github.com/crazy-max/gopls-analyzers/internal/xtools/collection/set"
 	"golang.org/x/tools/go/analysis"
 	"golang.org/x/tools/go/analysis/passes/inspect"
 	"golang.org/x/tools/go/ast/inspector"
@@ -39,10 +40,10 @@ var Analyzer = &analysis.Analyzer{
 
 func run(pass *analysis.Pass) (any, error) {
 	// Gather information whether file is generated or not
-	generated := make(map[*token.File]bool)
+	generated := make(set.Set[*token.File])
 	for _, file := range pass.Files {
 		if ast.IsGenerated(file) {
-			generated[pass.Fset.File(file.FileStart)] = true
+			generated.Insert(pass.Fset.File(file.FileStart))
 		}
 	}
 
@@ -51,7 +52,7 @@ func run(pass *analysis.Pass) (any, error) {
 		(*ast.SliceExpr)(nil),
 	}
 	inspect.Preorder(nodeFilter, func(n ast.Node) {
-		if _, ok := generated[pass.Fset.File(n.Pos())]; ok {
+		if generated.Contains(pass.Fset.File(n.Pos())) {
 			return // skip checking if it's generated code
 		}
 

@@ -13,7 +13,19 @@ import (
 	"go/ast"
 
 	"golang.org/x/tools/go/ast/inspector"
+	// no dependencies other than those of Cursor!
 )
+
+// EnclosingFile returns the Cursor for the enclosing File.
+//
+// TODO(adonovan): promote to Cursor.EnclosingFile method.
+func EnclosingFile(cur inspector.Cursor) inspector.Cursor {
+	// TODO(adonovan): optimize.
+	for cur := range cur.Enclosing((*ast.File)(nil)) {
+		return cur
+	}
+	panic("unreachable")
+}
 
 // FirstEnclosing returns the first value from [cursor.Enclosing] as
 // both a designated type and a [inspector.Cursor] pointing to it.
@@ -32,14 +44,4 @@ func FirstEnclosing[N ast.Node](cur inspector.Cursor) (N, inspector.Cursor) {
 		return cur.Node().(N), cur
 	}
 	return typ, inspector.Cursor{}
-}
-
-// Path returns the specified node followed by all its ancestors up to the file.
-// Use it as an adaptor between cursors and code that works with PathEnclosingInterval.
-// Ultimately all such code should be eliminated.
-func Path(cur inspector.Cursor) (path []ast.Node) {
-	for cur := range cur.Enclosing() {
-		path = append(path, cur.Node())
-	}
-	return
 }

@@ -1,0 +1,1324 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "predicateType": "https://slsa.dev/provenance/v1",
+  "subject": [
+    {
+      "name": "LICENSE",
+      "digest": {
+        "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+      }
+    },
+    {
+      "name": "UPSTREAM",
+      "digest": {
+        "sha256": "801d206f73b17d714bfc6a7bc2d8402c53553ddbd78a7875cabe87955305d57b"
+      }
+    },
+    {
+      "name": "analysis/analyzerutil/doc.go",
+      "digest": {
+        "sha256": "75c0959163a23afe8417dc1dcae9aaaa8825d82701db5f117d279663ae7e4f82"
+      }
+    },
+    {
+      "name": "analysis/analyzerutil/extractdoc.go",
+      "digest": {
+        "sha256": "1cc61a8af68ef42691d8c2c577fa8c436dc2a34a1c5fa0b68d2578b6da41eb49"
+      }
+    },
+    {
+      "name": "analysis/analyzerutil/readfile.go",
+      "digest": {
+        "sha256": "69b5d850cedc6d5401dc628c90fa1544b08dec67a4870a818c12226f31ac7bf8"
+      }
+    },
+    {
+      "name": "analysis/analyzerutil/version.go",
+      "digest": {
+        "sha256": "935332c2f539642ac7da2a26f26218765da7fe3939e6312654c25bdc589f42e5"
+      }
+    },
+    {
+      "name": "analysis/typeindex/typeindex.go",
+      "digest": {
+        "sha256": "42dbe5b6fdd7ffd24f09a9bd61770940278b973d0bac4d3ebc1fa0339d498e1b"
+      }
+    },
+    {
+      "name": "astutil/clone.go",
+      "digest": {
+        "sha256": "4d23c1b5e2be3438ae826fc2c5ea8b0a7e36934a16d44f0c79f452074dabd267"
+      }
+    },
+    {
+      "name": "astutil/comment.go",
+      "digest": {
+        "sha256": "65f99674e3636c12a2b4eb4deee0470d4c7f5bd241acb5bee144598041a1e886"
+      }
+    },
+    {
+      "name": "astutil/equal.go",
+      "digest": {
+        "sha256": "25c237eb4badc5d111211c22400a137f9e521ce869e2ed2976227cf890635128"
+      }
+    },
+    {
+      "name": "astutil/fields.go",
+      "digest": {
+        "sha256": "6eba5dea016aa19a3c416f364dc6327e9701e67ea91f89847ad82c2f2586964b"
+      }
+    },
+    {
+      "name": "astutil/purge.go",
+      "digest": {
+        "sha256": "6e3225b4ef7911bbbfe6eb437481ee77e744a1b0083b22c1d79eee46b455733e"
+      }
+    },
+    {
+      "name": "astutil/stringlit.go",
+      "digest": {
+        "sha256": "ce0257c50e3d23a97516cd084cae29633e892dbb31adc231d2c60e207aec77d3"
+      }
+    },
+    {
+      "name": "astutil/unpack.go",
+      "digest": {
+        "sha256": "4d976272b25d8956137a6c4461337c4216d380e5df42b57edfabaf0073b4e15b"
+      }
+    },
+    {
+      "name": "astutil/util.go",
+      "digest": {
+        "sha256": "7f5a7da5055897c1900f95d72dc83f33a0a84ac1046b56fe1fe88d68a15ed627"
+      }
+    },
+    {
+      "name": "collection/internal/fmtsort/sort.go",
+      "digest": {
+        "sha256": "89e9a6adb604270d54558f6d7faaaa3f6fee2ffe21f0a406c289918efdfd1d1e"
+      }
+    },
+    {
+      "name": "collection/set/set.go",
+      "digest": {
+        "sha256": "f274d2b51cb87de1a48e2834416f03834e636278e017347a8b752a784b4c16b8"
+      }
+    },
+    {
+      "name": "cursorutil/util.go",
+      "digest": {
+        "sha256": "b682d581b937caa0866cddcbbeef084dbcdaa3e2953f7bad889af27a336cbc6d"
+      }
+    },
+    {
+      "name": "flow/flow.go",
+      "digest": {
+        "sha256": "8790de9c6b5ede6b10cc053911a1b05b7c005f58cb044e0bfa5b8736987c113a"
+      }
+    },
+    {
+      "name": "flow/forward.go",
+      "digest": {
+        "sha256": "ac5ef9c3fc263c5be415341e9f1bc3a6a272b3de3ba3a14b3117040891f04b47"
+      }
+    },
+    {
+      "name": "flow/lattice.go",
+      "digest": {
+        "sha256": "ccd670bf384a2d3337c5a3221e494eb4dce4bd7936218475cb5bf1f5ce41cab0"
+      }
+    },
+    {
+      "name": "graph/allpaths.go",
+      "digest": {
+        "sha256": "b4f91216fabeb1a82361dc8029789aca66ceb28b7341dbe7a2314ad2a3923f0f"
+      }
+    },
+    {
+      "name": "graph/compact.go",
+      "digest": {
+        "sha256": "90fc48ab580df197ed12b8a02b884cd86623bf3a33be2e398c6c7e4332411d03"
+      }
+    },
+    {
+      "name": "graph/graph.go",
+      "digest": {
+        "sha256": "90c61d3382d68daa40d72b529953af7db8ce3253fa396aac04fd962ac1b821ce"
+      }
+    },
+    {
+      "name": "graph/index.go",
+      "digest": {
+        "sha256": "91f2500b494583dc5e1e1e1d2ca9020808ba281b53fa8faa7784b4cc2ac29b5a"
+      }
+    },
+    {
+      "name": "graph/order.go",
+      "digest": {
+        "sha256": "8bb8cca70a97962b04949322ef1a380ee969d431802449881a86f39a08343a57"
+      }
+    },
+    {
+      "name": "graph/reachable.go",
+      "digest": {
+        "sha256": "b039f107e30fe876356c67926ab71b32d287476eaa5b362f85cfebd4b543a165"
+      }
+    },
+    {
+      "name": "graph/scc.go",
+      "digest": {
+        "sha256": "d8ed51782e8c46a458982fc0fdef535b1f000b3364c15bf24a2b0f65282d0fb5"
+      }
+    },
+    {
+      "name": "graph/shortest.go",
+      "digest": {
+        "sha256": "a9e6f384d54f547006752714204c764201d2c75b31624d502c2d137eaae89a96"
+      }
+    },
+    {
+      "name": "graph/transpose.go",
+      "digest": {
+        "sha256": "71a8bcf3fb23301a3d98609ca0eec0ac491e82010b30092bcf60e36ab5e89b4e"
+      }
+    },
+    {
+      "name": "moreiters/iters.go",
+      "digest": {
+        "sha256": "d7fd950a377b70f0f6b1355a221ce1fd86da0fb51662736c925f6f2e2c924d5a"
+      }
+    },
+    {
+      "name": "moreslices/slices.go",
+      "digest": {
+        "sha256": "c7cbbac8145482c59480a59fb234a15a75b222ac751edc6a665a784688fe635c"
+      }
+    },
+    {
+      "name": "packagepath/packagepath.go",
+      "digest": {
+        "sha256": "e6d74ae4c46c2aba955f858d5605701842f8afa17955ae484348758a78435b7b"
+      }
+    },
+    {
+      "name": "refactor/delete.go",
+      "digest": {
+        "sha256": "86dbd74fea17202c39a2fae147a49e96e7f6a9920aa5c5ce564a87129d4f5f95"
+      }
+    },
+    {
+      "name": "refactor/edit.go",
+      "digest": {
+        "sha256": "2c189f474791b7937af3d20e13b78767ebea76005f5c40b7ab90fe3bf3f6a200"
+      }
+    },
+    {
+      "name": "refactor/imports.go",
+      "digest": {
+        "sha256": "82d6a91f9605faea896a827c4c20a124b8a320bd29a637bffe4c0e197bc0f58f"
+      }
+    },
+    {
+      "name": "refactor/refactor.go",
+      "digest": {
+        "sha256": "d0272cfbbb8f6e6c26e67ffb4c630d56315684968f48db7884605ce3d1eddbc0"
+      }
+    },
+    {
+      "name": "stdlib/deps.go",
+      "digest": {
+        "sha256": "8acfbf61fea3956818cad2d50ae2f4b2269aa4605b63c1a7a7e4ee4f5bf8a1fa"
+      }
+    },
+    {
+      "name": "stdlib/generate.go",
+      "digest": {
+        "sha256": "55d2b18fb16350816ac10414e3b1f858699687b5f53ee65f45fc8b5ef288c0c2"
+      }
+    },
+    {
+      "name": "stdlib/import.go",
+      "digest": {
+        "sha256": "38a8438bb7cb7c5fa13b979b99fdb9d2628481de6112a09468e52a2fcfae72e5"
+      }
+    },
+    {
+      "name": "stdlib/manifest.go",
+      "digest": {
+        "sha256": "36483af9689da5ca714f854c73b493cda3dac9c8a6167a4c30f170e4596fc311"
+      }
+    },
+    {
+      "name": "stdlib/stdlib.go",
+      "digest": {
+        "sha256": "081296b764bc64d4ec3a799ef497bbb93d2f3ee68a6aa49f60dd799005a7fd5a"
+      }
+    },
+    {
+      "name": "typeparams/common.go",
+      "digest": {
+        "sha256": "81ea60e60f7a0aa9c8516eb3b3befa0daabde5219b8f3028f2938fb0038e5873"
+      }
+    },
+    {
+      "name": "typeparams/copytermlist.go",
+      "digest": {
+        "sha256": "0108961190637039708f0c5b179cbdfb28bc180593ece09d4c6fa57a0c7d2472"
+      }
+    },
+    {
+      "name": "typeparams/coretype.go",
+      "digest": {
+        "sha256": "82d0bb19b1367aefdbea7c3f144066a20bf3f89d30bd912c3912ffac829e410a"
+      }
+    },
+    {
+      "name": "typeparams/free.go",
+      "digest": {
+        "sha256": "d39d723d4195ea17f845379bb43e6c915d9bbde1ff267b968284281307a3f62a"
+      }
+    },
+    {
+      "name": "typeparams/normalize.go",
+      "digest": {
+        "sha256": "6d2460bb979dee4be8a30f5966fdb6a274790f52e7058edc900e8b2b5b4fe3e5"
+      }
+    },
+    {
+      "name": "typeparams/termlist.go",
+      "digest": {
+        "sha256": "12c02e6bfb07862b3c689521de7f140d709764615ba45a217c0975fef36775bc"
+      }
+    },
+    {
+      "name": "typeparams/typeset.go",
+      "digest": {
+        "sha256": "d4c21248ed6dc6fe4caa7988f82ab27dc4c679b820098c69c3c4151ffb603ddd"
+      }
+    },
+    {
+      "name": "typeparams/typeterm.go",
+      "digest": {
+        "sha256": "8b07ccdb692525921710ac25043c57b3a1472eda1bc2dfc701b9793835a662d2"
+      }
+    },
+    {
+      "name": "typesinternal/assignedaddress.go",
+      "digest": {
+        "sha256": "9b95f68834ce13ebcc2ae8fd67cb6e1ec326408ec478b9165f9c80c82fe56f6e"
+      }
+    },
+    {
+      "name": "typesinternal/classify_call.go",
+      "digest": {
+        "sha256": "c21f7aac6fddbb500ba90df9627e552b9a73b87df03999925548c31f70ade0c3"
+      }
+    },
+    {
+      "name": "typesinternal/element.go",
+      "digest": {
+        "sha256": "b2d5ace81848043868087b73edbce82315074196f89bf4edea57d38b5f6f50a6"
+      }
+    },
+    {
+      "name": "typesinternal/errorcode.go",
+      "digest": {
+        "sha256": "194f42c4cfa2bcb5ac5ebd9b8400a6424d4ffb4d2e4996d3763598791467207b"
+      }
+    },
+    {
+      "name": "typesinternal/errorcode_string.go",
+      "digest": {
+        "sha256": "32f91e4d3af45b513dffba82d283db0c5981ce6aa16172a74b65aed383956b8e"
+      }
+    },
+    {
+      "name": "typesinternal/fx.go",
+      "digest": {
+        "sha256": "f52d46d3390667671c16898659c5b924f34adbaa8ab8a8795b12ab7d68fda760"
+      }
+    },
+    {
+      "name": "typesinternal/isnamed.go",
+      "digest": {
+        "sha256": "f288b629adaa971f2f4160e48c675595ce0ac5374036a6714a3a6d0d9bb83bd7"
+      }
+    },
+    {
+      "name": "typesinternal/qualifier.go",
+      "digest": {
+        "sha256": "3f184e8309137ba66593f203eb258b1261669e85af3c3aa62ee252b87aa652c1"
+      }
+    },
+    {
+      "name": "typesinternal/recv.go",
+      "digest": {
+        "sha256": "26b8f192f5b835bd46f45094338f692cb2b1fbfc06ca3ed453cb5c3736135075"
+      }
+    },
+    {
+      "name": "typesinternal/toonew.go",
+      "digest": {
+        "sha256": "bc8c679cdad464de6c4d70e841196c49ae455d144a62e172927167739ab64b73"
+      }
+    },
+    {
+      "name": "typesinternal/typeindex/typeindex.go",
+      "digest": {
+        "sha256": "7def0a9c52533b8830e45f37ce9ef9ca6352fa0ac9f390f952750db651bebd68"
+      }
+    },
+    {
+      "name": "typesinternal/types.go",
+      "digest": {
+        "sha256": "1e8716d406e31366d4d51d9dc2eee120f9a3b3598c5c66632c5eceb9558229a6"
+      }
+    },
+    {
+      "name": "typesinternal/zerovalue.go",
+      "digest": {
+        "sha256": "45f590c7f20578930dbd22178b02f238d0c3b543accf01b911fcad38a6e90187"
+      }
+    },
+    {
+      "name": "versions/features.go",
+      "digest": {
+        "sha256": "08ff0e3b5231c95aa3371dc33f97730103ce3b93c96338e552c2b1af37189187"
+      }
+    },
+    {
+      "name": "versions/gover.go",
+      "digest": {
+        "sha256": "fe5a58b005181f17e132c3261ce552a58454d178356bf8a5f294914d3915a750"
+      }
+    },
+    {
+      "name": "versions/types.go",
+      "digest": {
+        "sha256": "e08b60c8fe9503229f2e5dac29d84ba092e14aba41824e68f201b338e40930a6"
+      }
+    },
+    {
+      "name": "versions/versions.go",
+      "digest": {
+        "sha256": "c63d071bcf95bb6a3f1f869a51255198980de8c36ddbff20227653cd33b4769d"
+      }
+    }
+  ],
+  "predicate": {
+    "buildDefinition": {
+      "buildType": "https://github.com/moby/buildkit/blob/master/docs/attestations/slsa-definitions.md",
+      "resolvedDependencies": [
+        {
+          "uri": "pkg:docker/docker/dockerfile@1",
+          "digest": {
+            "sha256": "572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183"
+          }
+        },
+        {
+          "uri": "pkg:docker/golang@1.27-alpine3.24?platform=linux%2Famd64",
+          "digest": {
+            "sha256": "73ccbb50bd7aee45389a12248d61e76f144a841429551fd6208201b535b09868"
+          }
+        },
+        {
+          "uri": "pkg:docker/tonistiigi/xx@1.10.0?platform=linux%2Famd64",
+          "digest": {
+            "sha256": "40fe21f44bb8cddf1eb1226db190d0a984118f62ee02a91b77d99448d28264a6"
+          }
+        }
+      ],
+      "externalParameters": {
+        "configSource": {
+          "path": "Dockerfile"
+        },
+        "request": {
+          "frontend": "gateway.v0",
+          "args": {
+            "build-arg:BUILDKIT_CONTEXT_KEEP_GIT_DIR": "1",
+            "build-arg:GO_VERSION": "1.27",
+            "cmdline": "docker/dockerfile:1",
+            "local-sessionid:context": "7mxz1fbohl7szww173yrmg1lr",
+            "local-sessionid:dockerfile": "7mxz1fbohl7szww173yrmg1lr",
+            "source": "docker/dockerfile:1",
+            "target": "update-xtools"
+          },
+          "locals": [
+            {
+              "name": "context"
+            },
+            {
+              "name": "dockerfile"
+            }
+          ],
+          "root": {
+            "configSource": {
+              "path": "Dockerfile"
+            },
+            "request": {
+              "args": {
+                "build-arg:BUILDKIT_CONTEXT_KEEP_GIT_DIR": "1",
+                "build-arg:GO_VERSION": "1.27",
+                "local-sessionid:context": "7mxz1fbohl7szww173yrmg1lr",
+                "local-sessionid:dockerfile": "7mxz1fbohl7szww173yrmg1lr",
+                "target": "update-xtools",
+                "vcs:localdir:context": ".",
+                "vcs:localdir:dockerfile": ".",
+                "vcs:revision": "33ee4c59426f4681d99d9bab3f89b7cd9adf0837",
+                "vcs:source": "https://github.com/crazy-max/gopls-analyzers"
+              }
+            }
+          },
+          "compatibilityVersion": 30
+        }
+      },
+      "internalParameters": {
+        "buildConfig": {
+          "digestMapping": {
+            "sha256:2d4df15db99487283acd95c0b40fba9b01030d041a880d83a814c0da31f514c5": "step7",
+            "sha256:6a527580f18e2c3ee41d6390e1a5d2c7f75e7690279ee2f6f690022443ef72d5": "step6",
+            "sha256:70400062baab8b85d1c9929306e2a85435d5cb1430a7398913f0bc3015177d71": "step8",
+            "sha256:903af848b414b310e8dbf59baee71b9b79d4cfd96ef649683e84e7878840d5fd": "step4",
+            "sha256:b85e5bd3f7388800688b9b466373d4580c71a1dae85f606887319538bc4e3b8f": "step3",
+            "sha256:c78aa9e7c9871c725353a16ebad2e753a09e5f69da788ce9f09c326f9e4dab77": "step1",
+            "sha256:d26ec25b0e25ed501e76458a0a5e1286f1bb8974321874d99055e728f43fa12d": "step0",
+            "sha256:e4a1ef6d672844af9803e85b42ad6e5f2a8b24091985135c13c346df846875ba": "step2",
+            "sha256:e793fc48ab05df8ec7ab551fdd7a8e571ae14ffc4374fca0be867d62b086d42a": "step9",
+            "sha256:e88e1b1bbacbd1adcd952c60cf1e8c46bb1dce60eeac4dae1bdfe942481906e4": "step10",
+            "sha256:f9f237871ca4b7fb6c45481e35aaa7994814cdefb084700fa82d91b7a11ff8fb": "step5"
+          },
+          "llbDefinition": [
+            {
+              "id": "step0",
+              "op": {
+                "Op": {
+                  "source": {
+                    "identifier": "docker-image://docker.io/library/golang:1.27-alpine3.24@sha256:73ccbb50bd7aee45389a12248d61e76f144a841429551fd6208201b535b09868"
+                  }
+                },
+                "constraints": {},
+                "platform": {
+                  "Architecture": "amd64",
+                  "OS": "linux"
+                }
+              }
+            },
+            {
+              "id": "step1",
+              "op": {
+                "Op": {
+                  "source": {
+                    "identifier": "docker-image://docker.io/tonistiigi/xx:1.10.0@sha256:40fe21f44bb8cddf1eb1226db190d0a984118f62ee02a91b77d99448d28264a6"
+                  }
+                },
+                "constraints": {},
+                "platform": {
+                  "Architecture": "amd64",
+                  "OS": "linux"
+                }
+              }
+            },
+            {
+              "id": "step2",
+              "inputs": [
+                "step0:0",
+                "step1:0"
+              ],
+              "op": {
+                "Op": {
+                  "file": {
+                    "actions": [
+                      {
+                        "Action": {
+                          "copy": {
+                            "allowEmptyWildcard": true,
+                            "allowWildcard": true,
+                            "createDestPath": true,
+                            "dest": "/",
+                            "dirCopyContents": true,
+                            "followSymlink": true,
+                            "mode": -1,
+                            "src": "/",
+                            "timestamp": -1
+                          }
+                        },
+                        "input": 0,
+                        "output": 0,
+                        "secondaryInput": 1
+                      }
+                    ]
+                  }
+                },
+                "constraints": {}
+              }
+            },
+            {
+              "id": "step3",
+              "inputs": [
+                "step2:0"
+              ],
+              "op": {
+                "Op": {
+                  "exec": {
+                    "meta": {
+                      "args": [
+                        "/bin/sh",
+                        "-c",
+                        "apk add --no-cache file gcc git linux-headers musl-dev"
+                      ],
+                      "cwd": "/go",
+                      "env": [
+                        "PATH=/go/bin:/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                        "GOLANG_VERSION=1.27.5",
+                        "GOPATH=/go",
+                        "GOFLAGS=-buildvcs=false",
+                        "GOTOOLCHAIN=local"
+                      ],
+                      "removeMountStubsRecursive": true
+                    },
+                    "mounts": [
+                      {
+                        "dest": "/"
+                      }
+                    ]
+                  }
+                },
+                "constraints": {},
+                "platform": {
+                  "Architecture": "amd64",
+                  "OS": "linux"
+                }
+              }
+            },
+            {
+              "id": "step4",
+              "inputs": [
+                "step3:0"
+              ],
+              "op": {
+                "Op": {
+                  "file": {
+                    "actions": [
+                      {
+                        "Action": {
+                          "mkdir": {
+                            "makeParents": true,
+                            "mode": 493,
+                            "path": "/src",
+                            "timestamp": -1
+                          }
+                        },
+                        "input": 0,
+                        "output": 0,
+                        "secondaryInput": -1
+                      }
+                    ]
+                  }
+                },
+                "constraints": {}
+              }
+            },
+            {
+              "id": "step5",
+              "op": {
+                "Op": {
+                  "source": {
+                    "attrs": {
+                      "local.excludepatterns": "[\"bin\"]",
+                      "local.sharedkeyhint": "context"
+                    },
+                    "identifier": "local://context"
+                  }
+                },
+                "constraints": {}
+              }
+            },
+            {
+              "id": "step6",
+              "inputs": [
+                "step4:0",
+                "step5:0"
+              ],
+              "op": {
+                "Op": {
+                  "file": {
+                    "actions": [
+                      {
+                        "Action": {
+                          "copy": {
+                            "allowEmptyWildcard": true,
+                            "allowWildcard": true,
+                            "createDestPath": true,
+                            "dest": "/src/",
+                            "dirCopyContents": true,
+                            "followSymlink": true,
+                            "mode": -1,
+                            "src": "/go.mod",
+                            "timestamp": -1
+                          }
+                        },
+                        "input": 0,
+                        "output": -1,
+                        "secondaryInput": 1
+                      },
+                      {
+                        "Action": {
+                          "copy": {
+                            "allowEmptyWildcard": true,
+                            "allowWildcard": true,
+                            "createDestPath": true,
+                            "dest": "/src/",
+                            "dirCopyContents": true,
+                            "followSymlink": true,
+                            "mode": -1,
+                            "src": "/go.sum",
+                            "timestamp": -1
+                          }
+                        },
+                        "input": 2,
+                        "output": 0,
+                        "secondaryInput": 1
+                      }
+                    ]
+                  }
+                },
+                "constraints": {}
+              }
+            },
+            {
+              "id": "step7",
+              "inputs": [
+                "step6:0"
+              ],
+              "op": {
+                "Op": {
+                  "exec": {
+                    "meta": {
+                      "args": [
+                        "/bin/sh",
+                        "-c",
+                        "go mod download"
+                      ],
+                      "cwd": "/src",
+                      "env": [
+                        "PATH=/go/bin:/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                        "GOLANG_VERSION=1.27.5",
+                        "GOTOOLCHAIN=local",
+                        "GOPATH=/go",
+                        "GOFLAGS=-buildvcs=false"
+                      ],
+                      "removeMountStubsRecursive": true
+                    },
+                    "mounts": [
+                      {
+                        "dest": "/"
+                      },
+                      {
+                        "cacheOpt": {
+                          "ID": "//go/pkg/mod"
+                        },
+                        "dest": "/go/pkg/mod",
+                        "input": -1,
+                        "mountType": 3,
+                        "output": -1
+                      },
+                      {
+                        "cacheOpt": {
+                          "ID": "//root/.cache/go-build"
+                        },
+                        "dest": "/root/.cache/go-build",
+                        "input": -1,
+                        "mountType": 3,
+                        "output": -1
+                      }
+                    ]
+                  }
+                },
+                "constraints": {},
+                "platform": {
+                  "Architecture": "amd64",
+                  "OS": "linux"
+                }
+              }
+            },
+            {
+              "id": "step8",
+              "inputs": [
+                "step7:0",
+                "step5:0"
+              ],
+              "op": {
+                "Op": {
+                  "exec": {
+                    "meta": {
+                      "args": [
+                        "/bin/sh",
+                        "-c",
+                        "  set -eu\n  go run ./hack/update\n  mkdir -p /out/internal\n  cp go.mod go.sum /out/\n  cp -r internal/gopls internal/xtools /out/internal/\n"
+                      ],
+                      "cwd": "/src",
+                      "env": [
+                        "PATH=/go/bin:/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                        "GOLANG_VERSION=1.27.5",
+                        "GOTOOLCHAIN=local",
+                        "GOPATH=/go",
+                        "GOFLAGS=-buildvcs=false"
+                      ],
+                      "removeMountStubsRecursive": true
+                    },
+                    "mounts": [
+                      {
+                        "dest": "/"
+                      },
+                      {
+                        "cacheOpt": {
+                          "ID": "//go/pkg/mod"
+                        },
+                        "dest": "/go/pkg/mod",
+                        "input": -1,
+                        "mountType": 3,
+                        "output": -1
+                      },
+                      {
+                        "cacheOpt": {
+                          "ID": "//root/.cache/go-build"
+                        },
+                        "dest": "/root/.cache/go-build",
+                        "input": -1,
+                        "mountType": 3,
+                        "output": -1
+                      },
+                      {
+                        "dest": "/src",
+                        "input": 1,
+                        "output": -1
+                      }
+                    ]
+                  }
+                },
+                "constraints": {},
+                "platform": {
+                  "Architecture": "amd64",
+                  "OS": "linux"
+                }
+              }
+            },
+            {
+              "id": "step9",
+              "inputs": [
+                "step8:0"
+              ],
+              "op": {
+                "Op": {
+                  "file": {
+                    "actions": [
+                      {
+                        "Action": {
+                          "copy": {
+                            "allowEmptyWildcard": true,
+                            "allowWildcard": true,
+                            "createDestPath": true,
+                            "dest": "/",
+                            "dirCopyContents": true,
+                            "followSymlink": true,
+                            "mode": -1,
+                            "src": "/out/internal/xtools",
+                            "timestamp": -1
+                          }
+                        },
+                        "input": -1,
+                        "output": 0,
+                        "secondaryInput": 0
+                      }
+                    ]
+                  }
+                },
+                "constraints": {}
+              }
+            },
+            {
+              "id": "step10",
+              "inputs": [
+                "step9:0"
+              ],
+              "op": {
+                "Op": {}
+              }
+            }
+          ]
+        },
+        "builderPlatform": "linux/amd64",
+        "github_actor": "crazy-max",
+        "github_actor_id": "1951866",
+        "github_event_name": "schedule",
+        "github_event_payload": {
+          "repository": {
+            "allow_forking": true,
+            "archive_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/{archive_format}{/ref}",
+            "archived": false,
+            "assignees_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/assignees{/user}",
+            "blobs_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/git/blobs{/sha}",
+            "branches_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/branches{/branch}",
+            "clone_url": "https://github.com/crazy-max/gopls-analyzers.git",
+            "collaborators_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/collaborators{/collaborator}",
+            "comments_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/comments{/number}",
+            "commits_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/commits{/sha}",
+            "compare_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/compare/{base}...{head}",
+            "contents_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/contents/{+path}",
+            "contributors_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/contributors",
+            "created_at": "2026-11-13T10:53:03Z",
+            "default_branch": "main",
+            "deployments_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/deployments",
+            "description": "Run gopls analyzers with a single go vet-compatible tool",
+            "disabled": false,
+            "downloads_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/downloads",
+            "events_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/events",
+            "fork": false,
+            "forks": 1,
+            "forks_count": 1,
+            "forks_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/forks",
+            "full_name": "crazy-max/gopls-analyzers",
+            "git_commits_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/git/commits{/sha}",
+            "git_refs_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/git/refs{/sha}",
+            "git_tags_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/git/tags{/sha}",
+            "git_url": "git://github.com/crazy-max/gopls-analyzers.git",
+            "has_discussions": true,
+            "has_downloads": false,
+            "has_issues": true,
+            "has_pages": false,
+            "has_projects": false,
+            "has_pull_requests": true,
+            "has_wiki": false,
+            "homepage": null,
+            "hooks_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/hooks",
+            "html_url": "https://github.com/crazy-max/gopls-analyzers",
+            "id": 1456483054,
+            "is_template": false,
+            "issue_comment_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/issues/comments{/number}",
+            "issue_events_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/issues/events{/number}",
+            "issues_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/issues{/number}",
+            "keys_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/keys{/key_id}",
+            "labels_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/labels{/name}",
+            "language": "Go",
+            "languages_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/languages",
+            "license": {
+              "key": "mit",
+              "name": "MIT License",
+              "node_id": "MDc6TGljZW5zZTEz",
+              "spdx_id": "MIT",
+              "url": "https://api.github.com/licenses/mit"
+            },
+            "merges_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/merges",
+            "milestones_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/milestones{/number}",
+            "mirror_url": null,
+            "name": "gopls-analyzers",
+            "node_id": "R_kgDOVtAq7g",
+            "notifications_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/notifications{?since,all,participating}",
+            "open_issues": 7,
+            "open_issues_count": 7,
+            "owner": {
+              "avatar_url": "https://avatars.githubusercontent.com/u/1951866?v=4",
+              "events_url": "https://api.github.com/users/crazy-max/events{/privacy}",
+              "followers_url": "https://api.github.com/users/crazy-max/followers",
+              "following_url": "https://api.github.com/users/crazy-max/following{/other_user}",
+              "gists_url": "https://api.github.com/users/crazy-max/gists{/gist_id}",
+              "gravatar_id": "",
+              "html_url": "https://github.com/crazy-max",
+              "id": 1951866,
+              "login": "crazy-max",
+              "node_id": "MDQ6VXNlcjE5NTE4NjY=",
+              "organizations_url": "https://api.github.com/users/crazy-max/orgs",
+              "received_events_url": "https://api.github.com/users/crazy-max/received_events",
+              "repos_url": "https://api.github.com/users/crazy-max/repos",
+              "site_admin": false,
+              "starred_url": "https://api.github.com/users/crazy-max/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/crazy-max/subscriptions",
+              "type": "User",
+              "url": "https://api.github.com/users/crazy-max",
+              "user_view_type": "public"
+            },
+            "private": false,
+            "pull_request_creation_policy": "all",
+            "pulls_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/pulls{/number}",
+            "pushed_at": "2026-12-12T00:28:31Z",
+            "releases_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/releases{/id}",
+            "size": 448,
+            "ssh_url": "git@github.com:crazy-max/gopls-analyzers.git",
+            "stargazers_count": 0,
+            "stargazers_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/stargazers",
+            "statuses_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/statuses/{sha}",
+            "subscribers_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/subscribers",
+            "subscription_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/subscription",
+            "svn_url": "https://github.com/crazy-max/gopls-analyzers",
+            "tags_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/tags",
+            "teams_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/teams",
+            "topics": [],
+            "trees_url": "https://api.github.com/repos/crazy-max/gopls-analyzers/git/trees{/sha}",
+            "updated_at": "2026-11-14T23:01:49Z",
+            "url": "https://api.github.com/repos/crazy-max/gopls-analyzers",
+            "visibility": "public",
+            "watchers": 0,
+            "watchers_count": 0,
+            "web_commit_signoff_required": false
+          },
+          "schedule": "0 */12 * * *",
+          "workflow": ".github/workflows/gopls-update.yml"
+        },
+        "github_job": "update",
+        "github_ref": "refs/heads/main",
+        "github_ref_name": "main",
+        "github_ref_protected": "true",
+        "github_ref_type": "branch",
+        "github_repository": "crazy-max/gopls-analyzers",
+        "github_repository_id": "1456483054",
+        "github_repository_owner": "crazy-max",
+        "github_repository_owner_id": "1951866",
+        "github_run_attempt": "1",
+        "github_run_id": "48972906109",
+        "github_run_number": "78",
+        "github_runner_arch": "X64",
+        "github_runner_environment": "github-hosted",
+        "github_runner_image_os": "ubuntu26",
+        "github_runner_image_version": "20261129.15.1",
+        "github_runner_name": "GitHub Actions 1000506918",
+        "github_runner_os": "Linux",
+        "github_runner_tracking_id": "github_8c60e777-89c3-4595-92c7-85e98079e946",
+        "github_server_url": "https://github.com",
+        "github_triggering_actor": "crazy-max",
+        "github_workflow": "gopls-update",
+        "github_workflow_ref": "crazy-max/gopls-analyzers/.github/workflows/gopls-update.yml@refs/heads/main",
+        "github_workflow_sha": "33ee4c59426f4681d99d9bab3f89b7cd9adf0837",
+        "targetPlatform": "linux/amd64"
+      }
+    },
+    "runDetails": {
+      "builder": {
+        "id": "https://github.com/crazy-max/gopls-analyzers/actions/runs/48972906109/attempts/1"
+      },
+      "metadata": {
+        "invocationId": "yikgchc2rzorepzrq90hv6xm4",
+        "startedOn": "2026-12-12T12:14:35.357383223Z",
+        "finishedOn": "2026-12-12T12:14:47.018229527Z",
+        "buildkit_metadata": {
+          "vcs": {
+            "localdir:context": ".",
+            "localdir:dockerfile": ".",
+            "revision": "33ee4c59426f4681d99d9bab3f89b7cd9adf0837",
+            "source": "https://github.com/crazy-max/gopls-analyzers"
+          },
+          "source": {
+            "locations": {
+              "step0": {
+                "locations": [
+                  {
+                    "ranges": [
+                      {
+                        "start": {
+                          "line": 14
+                        },
+                        "end": {
+                          "line": 14
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "step1": {
+                "locations": [
+                  {
+                    "ranges": [
+                      {
+                        "start": {
+                          "line": 11
+                        },
+                        "end": {
+                          "line": 11
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "step2": {
+                "locations": [
+                  {
+                    "ranges": [
+                      {
+                        "start": {
+                          "line": 17
+                        },
+                        "end": {
+                          "line": 17
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "step3": {
+                "locations": [
+                  {
+                    "ranges": [
+                      {
+                        "start": {
+                          "line": 18
+                        },
+                        "end": {
+                          "line": 18
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "step4": {
+                "locations": [
+                  {
+                    "ranges": [
+                      {
+                        "start": {
+                          "line": 19
+                        },
+                        "end": {
+                          "line": 19
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "step5": {},
+              "step6": {
+                "locations": [
+                  {
+                    "ranges": [
+                      {
+                        "start": {
+                          "line": 37
+                        },
+                        "end": {
+                          "line": 37
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "step7": {
+                "locations": [
+                  {
+                    "ranges": [
+                      {
+                        "start": {
+                          "line": 38
+                        },
+                        "end": {
+                          "line": 38
+                        }
+                      },
+                      {
+                        "start": {
+                          "line": 39
+                        },
+                        "end": {
+                          "line": 39
+                        }
+                      },
+                      {
+                        "start": {
+                          "line": 40
+                        },
+                        "end": {
+                          "line": 40
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "step8": {
+                "locations": [
+                  {
+                    "ranges": [
+                      {
+                        "start": {
+                          "line": 66
+                        },
+                        "end": {
+                          "line": 66
+                        }
+                      },
+                      {
+                        "start": {
+                          "line": 67
+                        },
+                        "end": {
+                          "line": 67
+                        }
+                      },
+                      {
+                        "start": {
+                          "line": 68
+                        },
+                        "end": {
+                          "line": 68
+                        }
+                      },
+                      {
+                        "start": {
+                          "line": 69
+                        },
+                        "end": {
+                          "line": 69
+                        }
+                      },
+                      {
+                        "start": {
+                          "line": 70
+                        },
+                        "end": {
+                          "line": 70
+                        }
+                      },
+                      {
+                        "start": {
+                          "line": 71
+                        },
+                        "end": {
+                          "line": 71
+                        }
+                      },
+                      {
+                        "start": {
+                          "line": 72
+                        },
+                        "end": {
+                          "line": 72
+                        }
+                      },
+                      {
+                        "start": {
+                          "line": 73
+                        },
+                        "end": {
+                          "line": 73
+                        }
+                      },
+                      {
+                        "start": {
+                          "line": 74
+                        },
+                        "end": {
+                          "line": 74
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "step9": {
+                "locations": [
+                  {
+                    "ranges": [
+                      {
+                        "start": {
+                          "line": 83
+                        },
+                        "end": {
+                          "line": 83
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            "infos": [
+              {
+                "filename": "Dockerfile",
+                "language": "Dockerfile",
+                "data": "IyBzeW50YXg9ZG9ja2VyL2RvY2tlcmZpbGU6MQoKQVJHIEdPX1ZFUlNJT049IjEuMjciCiMgcmVub3ZhdGU6IGRhdGFzb3VyY2U9ZG9ja2VyIGRlcE5hbWU9YWxwaW5lIHZlcnNpb25pbmc9ZG9ja2VyCkFSRyBBTFBJTkVfVkVSU0lPTj0iMy4yNCIKIyByZW5vdmF0ZTogZGF0YXNvdXJjZT1kb2NrZXIgZGVwTmFtZT10b25pc3RpaWdpL3h4IHZlcnNpb25pbmc9ZG9ja2VyCkFSRyBYWF9WRVJTSU9OPSIxLjEwLjAiCiMgcmVub3ZhdGU6IGRhdGFzb3VyY2U9Z2l0aHViLXJlbGVhc2VzIGRlcE5hbWU9Z29sYW5nY2kvZ29sYW5nY2ktbGludApBUkcgR09MQU5HQ0lfTElOVF9WRVJTSU9OPSJ2Mi4xNS4wIgoKRlJPTSAtLXBsYXRmb3JtPSRCVUlMRFBMQVRGT1JNIHRvbmlzdGlpZ2kveHg6JHtYWF9WRVJTSU9OfSBBUyB4eApGUk9NIC0tcGxhdGZvcm09JEJVSUxEUExBVEZPUk0gZ29sYW5nY2kvZ29sYW5nY2ktbGludDoke0dPTEFOR0NJX0xJTlRfVkVSU0lPTn0tYWxwaW5lIEFTIGdvbGFuZ2NpLWxpbnQKCkZST00gLS1wbGF0Zm9ybT0kQlVJTERQTEFURk9STSBnb2xhbmc6JHtHT19WRVJTSU9OfS1hbHBpbmUke0FMUElORV9WRVJTSU9OfSBBUyBiYXNlCkVOViBHT0ZMQUdTPSItYnVpbGR2Y3M9ZmFsc2UiCkVOViBHT1RPT0xDSEFJTj1sb2NhbApDT1BZIC0tZnJvbT14eCAvIC8KUlVOIGFwayBhZGQgLS1uby1jYWNoZSBmaWxlIGdjYyBnaXQgbGludXgtaGVhZGVycyBtdXNsLWRldgpXT1JLRElSIC9zcmMKCkZST00gYmFzZSBBUyB2ZXJzaW9uCkFSRyBHSVRfRkVUQ0hfSElTVE9SWT0wClJVTiAtLW1vdW50PXRhcmdldD0uLHJ3IDw8J0VPRicKICBzZXQgLWV1CiAgaWYgWyAiJEdJVF9GRVRDSF9ISVNUT1JZIiA9IDEgXTsgdGhlbgogICAgaWYgWyAiJChnaXQgcmV2LXBhcnNlIC0taXMtc2hhbGxvdy1yZXBvc2l0b3J5KSIgPSB0cnVlIF07IHRoZW4KICAgICAgZ2l0IGZldGNoIC0tdW5zaGFsbG93IC0tdGFncyBvcmlnaW4KICAgIGVsc2UKICAgICAgZ2l0IGZldGNoIC0tdGFncyBvcmlnaW4KICAgIGZpCiAgZmkKICB2ZXJzaW9uPSQoZ2l0IGRlc2NyaWJlIC0tbWF0Y2ggJ3ZbMC05XSonIC0tZGlydHk9Jy5tJyAtLWFsd2F5cyAtLXRhZ3MpCiAgZWNobyAiJHZlcnNpb24iIHwgdGVlIC90bXAvLnZlcnNpb24KRU9GCgpGUk9NIGJhc2UgQVMgYnVpbGQtYmFzZQpDT1BZIGdvLm1vZCBnby5zdW0gLi8KUlVOIC0tbW91bnQ9dHlwZT1jYWNoZSx0YXJnZXQ9L2dvL3BrZy9tb2QgXAogICAgLS1tb3VudD10eXBlPWNhY2hlLHRhcmdldD0vcm9vdC8uY2FjaGUvZ28tYnVpbGQgXAogIGdvIG1vZCBkb3dubG9hZAoKRlJPTSBidWlsZC1iYXNlIEFTIG1vZC10aWR5ClJVTiAtLW1vdW50PXR5cGU9YmluZCx0YXJnZXQ9LixydyBcCiAgICAtLW1vdW50PXR5cGU9Y2FjaGUsdGFyZ2V0PS9nby9wa2cvbW9kIFwKICAgIC0tbW91bnQ9dHlwZT1jYWNoZSx0YXJnZXQ9L3Jvb3QvLmNhY2hlL2dvLWJ1aWxkIFwKICBnbyBtb2QgdGlkeSAmJiBcCiAgbWtkaXIgL291dCAmJiBjcCBnby5tb2QgZ28uc3VtIC9vdXQvCgpGUk9NIHNjcmF0Y2ggQVMgbW9kLXVwZGF0ZQpDT1BZIC0tZnJvbT1tb2QtdGlkeSAvb3V0LyAvCgpGUk9NIG1vZC10aWR5IEFTIG1vZC12YWxpZGF0ZQpSVU4gLS1tb3VudD10eXBlPWJpbmQsdGFyZ2V0PS9jb250ZXh0IDw8J0VPRicKICBzZXQgLWV1CiAgc3RhdHVzPTAKICBmb3IgcGF0aCBpbiBnby5tb2QgZ28uc3VtOyBkbwogICAgZGlmZiAtdSAiL2NvbnRleHQvJHBhdGgiICIvb3V0LyRwYXRoIiB8fCBzdGF0dXM9MQogIGRvbmUKICBpZiBbICIkc3RhdHVzIiAtbmUgMCBdOyB0aGVuCiAgICBlY2hvID4mMiAnRVJST1I6IE1vZHVsZSBmaWxlcyBkaWZmZXIuIFJ1biAiZG9ja2VyIGJ1aWxkeCBiYWtlIG1vZC11cGRhdGUiLicKICAgIGV4aXQgMQogIGZpCkVPRgoKRlJPTSBidWlsZC1iYXNlIEFTIHVwZGF0ZS1zb3VyY2VzClJVTiAtLW1vdW50PXR5cGU9YmluZCx0YXJnZXQ9LixydyBcCiAgICAtLW1vdW50PXR5cGU9Y2FjaGUsdGFyZ2V0PS9nby9wa2cvbW9kIFwKICAgIC0tbW91bnQ9dHlwZT1jYWNoZSx0YXJnZXQ9L3Jvb3QvLmNhY2hlL2dvLWJ1aWxkIDw8RU9UCiAgc2V0IC1ldQogIGdvIHJ1biAuL2hhY2svdXBkYXRlCiAgbWtkaXIgLXAgL291dC9pbnRlcm5hbAogIGNwIGdvLm1vZCBnby5zdW0gL291dC8KICBjcCAtciBpbnRlcm5hbC9nb3BscyBpbnRlcm5hbC94dG9vbHMgL291dC9pbnRlcm5hbC8KRU9UCgpGUk9NIHNjcmF0Y2ggQVMgdXBkYXRlLW1vZHVsZXMKQ09QWSAtLWZyb209dXBkYXRlLXNvdXJjZXMgL291dC9nby5tb2QgL291dC9nby5zdW0gLwoKRlJPTSBzY3JhdGNoIEFTIHVwZGF0ZS1nb3BscwpDT1BZIC0tZnJvbT11cGRhdGUtc291cmNlcyAvb3V0L2ludGVybmFsL2dvcGxzIC8KCkZST00gc2NyYXRjaCBBUyB1cGRhdGUteHRvb2xzCkNPUFkgLS1mcm9tPXVwZGF0ZS1zb3VyY2VzIC9vdXQvaW50ZXJuYWwveHRvb2xzIC8KCkZST00gdXBkYXRlLXNvdXJjZXMgQVMgdXBkYXRlLXZhbGlkYXRlClJVTiAtLW1vdW50PXR5cGU9YmluZCx0YXJnZXQ9L2NvbnRleHQgPDwnRU9GJwogIHNldCAtZXUKICBzdGF0dXM9MAogIGZvciBwYXRoIGluIGdvLm1vZCBnby5zdW0gaW50ZXJuYWwvZ29wbHMgaW50ZXJuYWwveHRvb2xzOyBkbwogICAgZGlmZiAtcnUgIi9jb250ZXh0LyRwYXRoIiAiL291dC8kcGF0aCIgfHwgc3RhdHVzPTEKICBkb25lCiAgaWYgWyAiJHN0YXR1cyIgLW5lIDAgXTsgdGhlbgogICAgZWNobyA+JjIgJ0VSUk9SOiBHZW5lcmF0ZWQgc291cmNlcyBkaWZmZXIuIFJ1biAiZG9ja2VyIGJ1aWxkeCBiYWtlIC0tYWxsb3c9YnVpbGR4LmxvY2FsLmRlbGV0ZSB1cGRhdGUiLicKICAgIGV4aXQgMQogIGZpCkVPRgoKRlJPTSBidWlsZC1iYXNlIEFTIHRlc3QKUlVOIC0tbW91bnQ9dHlwZT1iaW5kLHRhcmdldD0uIFwKICAgIC0tbW91bnQ9dHlwZT1jYWNoZSx0YXJnZXQ9L2dvL3BrZy9tb2QgXAogICAgLS1tb3VudD10eXBlPWNhY2hlLHRhcmdldD0vcm9vdC8uY2FjaGUvZ28tYnVpbGQgXAogIG1rZGlyIC90bXAvY292ZXJhZ2UgJiYgXAogIEdPQ09WRVJESVI9L3RtcC9jb3ZlcmFnZSBnbyB0ZXN0IC12IC1jb3VudD0xIC1yYWNlIC4vLi4uICYmIFwKICBnbyB0b29sIGNvdmRhdGEgdGV4dGZtdCAtaT0vdG1wL2NvdmVyYWdlIC1vPS90bXAvY292ZXJhZ2UudHh0ICYmIFwKICBnbyB0b29sIGNvdmVyIC1mdW5jPS90bXAvY292ZXJhZ2UudHh0CgpGUk9NIHNjcmF0Y2ggQVMgdGVzdC1jb3ZlcmFnZQpDT1BZIC0tZnJvbT10ZXN0IC90bXAvY292ZXJhZ2UudHh0IC8KCkZST00gYnVpbGQtYmFzZSBBUyBsaW50ClJVTiAtLW1vdW50PXR5cGU9YmluZCx0YXJnZXQ9LiBcCiAgICAtLW1vdW50PXR5cGU9Y2FjaGUsdGFyZ2V0PS9nby9wa2cvbW9kIFwKICAgIC0tbW91bnQ9dHlwZT1jYWNoZSx0YXJnZXQ9L3Jvb3QvLmNhY2hlIFwKICAgIC0tbW91bnQ9ZnJvbT1nb2xhbmdjaS1saW50LHNvdXJjZT0vdXNyL2Jpbi9nb2xhbmdjaS1saW50LHRhcmdldD0vdXNyL2Jpbi9nb2xhbmdjaS1saW50IFwKICBnb2xhbmdjaS1saW50IHJ1biAuL2NtZC8uLi4gLi9oYWNrLy4uLgoKRlJPTSBidWlsZC1iYXNlIEFTIGJ1aWxkCkFSRyBUQVJHRVRQTEFURk9STQpFTlYgQ0dPX0VOQUJMRUQ9MApSVU4gLS1tb3VudD10eXBlPWJpbmQsdGFyZ2V0PS4gXAogICAgLS1tb3VudD10eXBlPWJpbmQsZnJvbT12ZXJzaW9uLHNvdXJjZT0vdG1wLy52ZXJzaW9uLHRhcmdldD0vdG1wLy52ZXJzaW9uIFwKICAgIC0tbW91bnQ9dHlwZT1jYWNoZSx0YXJnZXQ9L2dvL3BrZy9tb2QgXAogICAgLS1tb3VudD10eXBlPWNhY2hlLHRhcmdldD0vcm9vdC8uY2FjaGUvZ28tYnVpbGQgXAogIHh4LWdvIGJ1aWxkIC10cmltcGF0aCAtbGRmbGFncyAiLXMgLXcgLVggbWFpbi52ZXJzaW9uPSQoY2F0IC90bXAvLnZlcnNpb24pIiAtbyAvb3V0LyAuL2NtZC9nb3Bscy1hbmFseXplcnMgJiYgXAogIHh4LXZlcmlmeSAvb3V0LyoKCkZST00gc2NyYXRjaCBBUyBiaW5hcnkKQVJHIEJVSUxES0lUX1NCT01fU0NBTl9TVEFHRT10cnVlCkNPUFkgLS1mcm9tPWJ1aWxkIC9vdXQvIC8KCkZST00gLS1wbGF0Zm9ybT0kQlVJTERQTEFURk9STSBhbHBpbmU6JHtBTFBJTkVfVkVSU0lPTn0gQVMgYnVpbGQtYXJ0aWZhY3QKQVJHIFRBUkdFVE9TCkFSRyBUQVJHRVRBUkNICkFSRyBUQVJHRVRWQVJJQU5UClJVTiAtLW1vdW50PXR5cGU9YmluZCxmcm9tPWJpbmFyeSx0YXJnZXQ9L2J1aWxkIDw8J0VPRicKICBzZXQgLWV1CiAgbWtkaXIgL291dAogIGZpbGVuYW1lPSJnb3Bscy1hbmFseXplcnNfJHtUQVJHRVRPU31fJHtUQVJHRVRBUkNIfSR7VEFSR0VUVkFSSUFOVH0iCiAgZXh0ZW5zaW9uPSIiCiAgaWYgWyAiJFRBUkdFVE9TIiA9ICJ3aW5kb3dzIiBdOyB0aGVuCiAgICBleHRlbnNpb249Ii5leGUiCiAgZmkKICBjcCAiL2J1aWxkL2dvcGxzLWFuYWx5emVycyR7ZXh0ZW5zaW9ufSIgIi9vdXQvJHtmaWxlbmFtZX0ke2V4dGVuc2lvbn0iCkVPRgoKRlJPTSBzY3JhdGNoIEFTIGFydGlmYWN0CkNPUFkgLS1mcm9tPWJ1aWxkLWFydGlmYWN0IC9vdXQvIC8KCkZST00gc2NyYXRjaCBBUyBpbWFnZQpDT1BZIC0tZnJvbT1idWlsZCAvb3V0L2dvcGxzLWFuYWx5emVycyAvdXNyL2xvY2FsL2Jpbi9nb3Bscy1hbmFseXplcnMKRU5UUllQT0lOVCBbIi91c3IvbG9jYWwvYmluL2dvcGxzLWFuYWx5emVycyJdCg==",
+                "llbDefinition": [
+                  {
+                    "id": "step0",
+                    "op": {
+                      "Op": {
+                        "source": {
+                          "identifier": "local://dockerfile",
+                          "attrs": {
+                            "local.differ": "none",
+                            "local.followpaths": "[\"Dockerfile\",\"Dockerfile.dockerignore\",\"dockerfile\"]",
+                            "local.sharedkeyhint": "dockerfile"
+                          }
+                        }
+                      },
+                      "constraints": {}
+                    }
+                  },
+                  {
+                    "id": "step1",
+                    "op": {
+                      "Op": {}
+                    },
+                    "inputs": [
+                      "step0:0"
+                    ]
+                  }
+                ],
+                "digestMapping": {
+                  "sha256:254120a44f5220fb713fdbcba57a105bbccfe9663dc5797a7680f1cd03a0682e": "step1",
+                  "sha256:94501662c3e7b3a973f4dc26682116ea2a4b173c053cfb785abc9002cd5fb91d": "step0"
+                }
+              }
+            ]
+          },
+          "layers": {
+            "step0:0": [
+              [
+                {
+                  "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+                  "digest": "sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17",
+                  "size": 3853673
+                },
+                {
+                  "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+                  "digest": "sha256:72f614bf3966409bd2ca80488bd492f9bf3a8f2d66f7d1b4404ded9f7ca83924",
+                  "size": 244488
+                },
+                {
+                  "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+                  "digest": "sha256:690722e8f1df5048295007d73ea58a54f9aa14d3b57620d0c399b4aea0e5ad19",
+                  "size": 71307713
+                },
+                {
+                  "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+                  "digest": "sha256:9f2118ea6240aa9991ee11cc0aad94c98c666be58034065bbea453eef898e8ca",
+                  "size": 126
+                },
+                {
+                  "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+                  "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+                  "size": 32
+                }
+              ]
+            ],
+            "step1:0": [
+              [
+                {
+                  "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+                  "digest": "sha256:2850935e4794f381b58d27a1e5bde3eaa0d9eb442b9b1824ce943ca1e85c05e3",
+                  "size": 18390
+                }
+              ]
+            ]
+          }
+        },
+        "buildkit_completeness": {
+          "request": true,
+          "resolvedDependencies": false
+        }
+      }
+    }
+  }
+}
