@@ -86,6 +86,7 @@ jobs:
         with:
           source: .
           targets: update
+          provenance: false
           allow: buildx.local.delete
       -
         name: Create PR
