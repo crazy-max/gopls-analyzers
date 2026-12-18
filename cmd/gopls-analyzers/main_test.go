@@ -12,12 +12,10 @@ import (
 	"path/filepath"
 	"regexp"
 	"runtime"
-	"slices"
 	"strings"
 	"testing"
 
 	"golang.org/x/tools/go/analysis"
-	"golang.org/x/tools/go/analysis/passes/modernize"
 	"golang.org/x/tools/go/analysis/unitchecker"
 )
 
@@ -98,6 +96,16 @@ func TestCLI(t *testing.T) {
 		}
 	})
 
+	// Keep this independent of modernize.Suite so updates expose flag changes.
+	bundled := []string{
+		"any", "atomictypes", "embed", "embedlit", "errorsastype", "fillreturns",
+		"forvar", "importcomment", "infertypeargs", "maprange", "mapsloop", "minmax",
+		"newexpr", "nonewvars", "noresultvalues", "omitzero", "plusbuild", "rangeint",
+		"reflecttypeassert", "reflecttypefor", "simplifycompositelit",
+		"simplifyslice", "slicesbackward", "slicesclip", "slicescontains", "slicessort",
+		"stditerators", "stringsbuilder", "stringscut", "stringscutprefix", "stringsseq",
+		"testingcontext", "unsafefuncs", "unusedparams", "waitgroupgo", "yield",
+	}
 	t.Run("list analyzers", func(t *testing.T) {
 		cmd := exec.CommandContext(t.Context(), binary, "-list-analyzers")
 		// Listing does not require a Go module or project to analyze.
@@ -108,17 +116,9 @@ func TestCLI(t *testing.T) {
 		if err != nil || stderr.Len() != 0 {
 			t.Fatalf("list analyzers: %v\nstdout: %s\nstderr: %s", err, stdout, &stderr)
 		}
-		names := []string{
-			"embed", "fillreturns", "infertypeargs", "maprange", "nonewvars",
-			"noresultvalues", "omitzero", "simplifycompositelit", "simplifyslice", "unusedparams", "yield",
-		}
-		for _, analyzer := range modernize.Suite {
-			names = append(names, analyzer.Name)
-		}
-		slices.Sort(names)
 		var want strings.Builder
-		fmt.Fprintf(&want, "gopls-analyzers: bundled analyzers (%d):\n", len(names))
-		for _, name := range names {
+		fmt.Fprintf(&want, "gopls-analyzers: bundled analyzers (%d):\n", len(bundled))
+		for _, name := range bundled {
 			fmt.Fprintf(&want, "  - %s\n", name)
 		}
 		if string(stdout) != want.String() {
@@ -142,18 +142,9 @@ func TestCLI(t *testing.T) {
 		for _, flag := range flags {
 			names[flag.Name] = flag.Bool
 		}
-		for _, name := range []string{
-			"embed", "fillreturns", "infertypeargs", "maprange",
-			"nonewvars", "noresultvalues", "omitzero", "simplifycompositelit", "simplifyslice",
-			"unusedparams", "yield",
-		} {
+		for _, name := range bundled {
 			if !names[name] {
 				t.Errorf("missing analyzer flag %q", name)
-			}
-		}
-		for _, analyzer := range modernize.Suite {
-			if !names[analyzer.Name] {
-				t.Errorf("missing modernize analyzer flag %q", analyzer.Name)
 			}
 		}
 		if !names["exclude-generated"] {
