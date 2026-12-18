@@ -110,7 +110,7 @@ func TestCLI(t *testing.T) {
 		}
 		names := []string{
 			"embed", "fillreturns", "infertypeargs", "maprange", "nonewvars",
-			"noresultvalues", "simplifycompositelit", "simplifyslice", "unusedparams", "yield",
+			"noresultvalues", "omitzero", "simplifycompositelit", "simplifyslice", "unusedparams", "yield",
 		}
 		for _, analyzer := range modernize.Suite {
 			names = append(names, analyzer.Name)
@@ -144,7 +144,7 @@ func TestCLI(t *testing.T) {
 		}
 		for _, name := range []string{
 			"embed", "fillreturns", "infertypeargs", "maprange",
-			"nonewvars", "noresultvalues", "simplifycompositelit", "simplifyslice",
+			"nonewvars", "noresultvalues", "omitzero", "simplifycompositelit", "simplifyslice",
 			"unusedparams", "yield",
 		} {
 			if !names[name] {
@@ -231,6 +231,7 @@ func TestCLI(t *testing.T) {
 		}
 	})
 
+	const tagged = "package fixture\n\ntype T struct {\n\tField struct{} `json:\",omitempty\"`\n}\n"
 	const source = `package fixture
 
 func Identity[T any](v T) T { return v }
@@ -438,6 +439,21 @@ func Slice(s []int) []int { return s[:len(s)] }
 			},
 			want:    []string{"fixture.go:2", "interface{} can be replaced by any"},
 			absent:  []string{"generated.go:", "ignored.go:"},
+			wantErr: true,
+		},
+		{
+			name:   "default fixes preserve omitempty",
+			flags:  []string{"-fix"},
+			source: tagged,
+			direct: true,
+			fixed:  tagged,
+		},
+		{
+			name:    "select omitzero",
+			flags:   []string{"-omitzero"},
+			source:  tagged + "\nvar Value interface{}\n",
+			want:    []string{"Omitempty has no effect"},
+			absent:  []string{"interface{} can be replaced by any"},
 			wantErr: true,
 		},
 		{

@@ -63,6 +63,7 @@ func main() {
 		simplifyslice.Analyzer,
 		unusedparams.Analyzer,
 		yield.Analyzer,
+		modernize.OmitZeroAnalyzer,
 	}
 	analyzers = append(analyzers, modernize.Suite...)
 
@@ -92,6 +93,19 @@ func main() {
 	for _, analyzer := range analyzers {
 		run := analyzer.Run
 		analyzer.Run = func(pass *analysis.Pass) (any, error) {
+			// Multichecker already drops explicitly disabled analyzers.
+			// Require an explicit opt-in before suggesting JSON tag changes.
+			if analyzer == modernize.OmitZeroAnalyzer {
+				var selected bool
+				flag.Visit(func(f *flag.Flag) {
+					if f.Name == analyzer.Name {
+						selected = true
+					}
+				})
+				if !selected {
+					return nil, nil
+				}
+			}
 			if !*verbose && !*verboseAnalyzers {
 				return run(exclude.filter(pass))
 			}
