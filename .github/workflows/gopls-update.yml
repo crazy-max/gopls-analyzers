@@ -73,6 +73,7 @@ jobs:
             }
             core.info(`Pinned: ${current}; latest stable: ${latest}; update: ${changed}`);
             core.setOutput('version', latest);
+            core.setOutput('title', `update golang.org/x/tools/gopls from ${current} to ${latest}`);
             core.setOutput('changed', changed);
       -
         name: Set up Docker Buildx
@@ -98,11 +99,11 @@ jobs:
             go.sum
             internal/gopls
             internal/xtools
-          commit-message: "update gopls to ${{ steps.release.outputs.version }}."
+          commit-message: ${{ steps.release.outputs.title }}
           signoff: true
           sign-commits: true
           delete-branch: true
-          title: "Update gopls to ${{ steps.release.outputs.version }}."
+          title: ${{ steps.release.outputs.title }}
           body: |
             Update the copied analyzers and their internal dependencies to gopls ${{ steps.release.outputs.version }}, together with the matching module requirements.
           labels: |
