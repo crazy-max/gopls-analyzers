@@ -164,6 +164,20 @@ func run() (retErr error) {
 			}
 		}
 	}
+	// Record all upstream analyzer packages, including those we don't copy.
+	entries, err := os.ReadDir(filepath.Join(gopls.Dir, "internal", "analysis"))
+	if err != nil {
+		return err
+	}
+	var packages strings.Builder
+	for _, entry := range entries {
+		if entry.IsDir() && entry.Name() != "testdata" {
+			fmt.Fprintln(&packages, entry.Name())
+		}
+	}
+	if err := write(filepath.Join(stage, "internal/gopls/ANALYZERS"), []byte(packages.String())); err != nil {
+		return err
+	}
 	for i, upstream := range []download{gopls, tools} {
 		dest := filepath.Join(stage, strings.TrimSuffix(sources[i].local, "/"))
 		license, err := os.ReadFile(filepath.Join(upstream.Dir, "LICENSE"))
