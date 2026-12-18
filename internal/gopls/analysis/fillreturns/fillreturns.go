@@ -17,8 +17,10 @@ import (
 	"strings"
 
 	"github.com/crazy-max/gopls-analyzers/internal/gopls/fuzzy"
-	"github.com/crazy-max/gopls-analyzers/internal/gopls/util/cursorutil"
 	"github.com/crazy-max/gopls-analyzers/internal/xtools/analysis/analyzerutil"
+	"github.com/crazy-max/gopls-analyzers/internal/xtools/astutil"
+	"github.com/crazy-max/gopls-analyzers/internal/xtools/collection/set"
+	"github.com/crazy-max/gopls-analyzers/internal/xtools/cursorutil"
 	"github.com/crazy-max/gopls-analyzers/internal/xtools/moreiters"
 	"github.com/crazy-max/gopls-analyzers/internal/xtools/typesinternal"
 	"golang.org/x/tools/go/analysis"
@@ -115,7 +117,7 @@ outer:
 			retTyps = append(retTyps, retTyp)
 		}
 
-		file, _ := cursorutil.FirstEnclosing[*ast.File](curRet)
+		file := astutil.EnclosingFile(curRet)
 		matches := MatchingIdents(retTyps, file, ret.Pos(), info, pass.Pkg)
 		qual := typesinternal.FileQualifier(file, pass.Pkg)
 		for i, retTyp := range retTyps {
@@ -264,7 +266,7 @@ func MatchingIdents(typs []types.Type, node ast.Node, pos token.Pos, info *types
 		matches[typ] = nil // create entry
 	}
 
-	seen := map[types.Object]struct{}{}
+	seen := make(set.Set[types.Object])
 	ast.Inspect(node, func(n ast.Node) bool {
 		if n == nil {
 			return false
@@ -293,10 +295,9 @@ func MatchingIdents(typs []types.Type, node ast.Node, pos token.Pos, info *types
 			return true
 		}
 		// Prevent duplicates in matches' values.
-		if _, ok = seen[obj]; ok {
+		if !seen.Insert(obj) {
 			return true
 		}
-		seen[obj] = struct{}{}
 		// Find the scope for the given position. Then, check whether the object
 		// exists within the scope.
 		innerScope := pkg.Scope().Innermost(pos)
