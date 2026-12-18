@@ -38,14 +38,14 @@ as it does for `go vet`.
 
 ### Select analyzers
 
-All bundled analyzers run by default. Passing positive analyzer flags selects
-only those analyzers:
+All bundled analyzers except `omitzero` run by default. Passing positive
+analyzer flags selects only those analyzers:
 
 ```console
 $ go vet -vettool=/absolute/path/to/gopls-analyzers -unusedparams -infertypeargs ./...
 ```
 
-Passing only negative flags disables those analyzers and keeps the rest:
+Passing only negative flags disables those checks in the default set:
 
 ```console
 $ go vet -vettool=/absolute/path/to/gopls-analyzers -unusedparams=false ./...
@@ -161,6 +161,14 @@ The executable also bundles the
 from x/tools. Its checks run by default alongside the gopls analyzers.
 Select or disable individual checks using their names, such as `-any`,
 `-rangeint`, or `-any=false`. There is no combined `-modernize` flag.
+
+> [!NOTE]
+> The separate `-omitzero` check reports ineffective JSON `omitempty` tags on
+> struct fields. It requires explicit selection because other packages may
+> rely on those tags.
+>
+> See https://github.com/golang/go/issues/76649 and
+> https://github.com/golang/go/issues/83236 for details.
 
 For example, check for `interface{}` declarations that can use `any`:
 
