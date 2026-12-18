@@ -11,8 +11,8 @@ import (
 	"go/ast"
 	"go/token"
 
-	"github.com/crazy-max/gopls-analyzers/internal/gopls/util/cursorutil"
 	"github.com/crazy-max/gopls-analyzers/internal/xtools/analysis/analyzerutil"
+	"github.com/crazy-max/gopls-analyzers/internal/xtools/cursorutil"
 	"github.com/crazy-max/gopls-analyzers/internal/xtools/typesinternal"
 	"golang.org/x/tools/go/analysis"
 	"golang.org/x/tools/go/analysis/passes/inspect"
